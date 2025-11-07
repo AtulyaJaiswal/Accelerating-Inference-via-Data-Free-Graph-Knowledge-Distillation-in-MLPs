@@ -1,0 +1,132 @@
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7018 ± 0.0003
+Teacher - Parity Mean: 0.1283 ± 0.0071
+Teacher - Equality Mean: 0.1221 ± 0.0069
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0764
+Teacher - Robustness Mean: 0.2145 ± 0.0117
+Student AUC: 0.6573 ± 0.0422
+Student - Parity Mean: 0.2633 ± 0.1705
+Student - Equality Mean: 0.2586 ± 0.1644
+Student - Counterfactual Fairness: 0.0811 ± 0.0011
+Student - Robustness Mean: 0.2587 ± 0.0729
+
+ Teacher AUC: 0.7885 ± 0.0024
+Teacher - Parity Mean: 0.2614 ± 0.0041
+Teacher - Equality Mean: 0.2823 ± 0.0008
+Teacher - Counterfactual Fairness: 0.0749 ± 0.0036
+Teacher - Robustness Mean: 0.3421 ± 0.0113
+Student AUC: 0.4924 ± 0.0044
+Student - Parity Mean: 0.0015 ± 0.0015
+Student - Equality Mean: 0.0076 ± 0.0076
+Student - Counterfactual Fairness: 0.0101 ± 0.0098
+Student - Robustness Mean: 0.0631 ± 0.0324
+
+ Teacher AUC: 0.7018 ± 0.0001
+Teacher - Parity Mean: 0.1277 ± 0.0083
+Teacher - Equality Mean: 0.1231 ± 0.0087
+Teacher - Counterfactual Fairness: 0.1807 ± 0.0798
+Teacher - Robustness Mean: 0.2160 ± 0.0121
+Student AUC: 0.6501 ± 0.0470
+Student - Parity Mean: 0.2795 ± 0.1082
+Student - Equality Mean: 0.2819 ± 0.0892
+Student - Counterfactual Fairness: 0.0702 ± 0.0145
+Student - Robustness Mean: 0.2595 ± 0.0315
+
+ Teacher AUC: 0.6964 ± 0.0002
+Teacher - Parity Mean: 0.1061 ± 0.0039
+Teacher - Equality Mean: 0.1101 ± 0.0050
+Teacher - Counterfactual Fairness: 0.3720 ± 0.0603
+Teacher - Robustness Mean: 0.3133 ± 0.0840
+Student AUC: 0.5332 ± 0.0023
+Student - Parity Mean: 0.1916 ± 0.0886
+Student - Equality Mean: 0.2254 ± 0.1081
+Student - Counterfactual Fairness: 0.2329 ± 0.1065
+Student - Robustness Mean: 0.4201 ± 0.0351
+
+ Teacher AUC: 0.6904 ± 0.0004
+Teacher - Parity Mean: 0.0885 ± 0.0217
+Teacher - Equality Mean: 0.0856 ± 0.0242
+Teacher - Counterfactual Fairness: 0.2745 ± 0.0367
+Teacher - Robustness Mean: 0.2453 ± 0.0417
+Student AUC: 0.5311 ± 0.0872
+Student - Parity Mean: 0.2420 ± 0.0335
+Student - Equality Mean: 0.2617 ± 0.0281
+Student - Counterfactual Fairness: 0.2547 ± 0.0906
+Student - Robustness Mean: 0.3431 ± 0.0325
+
+ Teacher AUC: 0.7017 ± 0.0002
+Teacher - Parity Mean: 0.1282 ± 0.0078
+Teacher - Equality Mean: 0.1232 ± 0.0086
+Teacher - Counterfactual Fairness: 0.1835 ± 0.0770
+Teacher - Robustness Mean: 0.2161 ± 0.0120
+Student AUC: 0.6501 ± 0.0470
+Student - Parity Mean: 0.2795 ± 0.1082
+Student - Equality Mean: 0.2819 ± 0.0892
+Student - Counterfactual Fairness: 0.0702 ± 0.0145
+Student - Robustness Mean: 0.2595 ± 0.0315
+
+ Teacher AUC: 0.7017 ± 0.0002
+Teacher - Parity Mean: 0.1206 ± 0.0030
+Teacher - Equality Mean: 0.1130 ± 0.0036
+Teacher - Counterfactual Fairness: 0.1785 ± 0.0653
+Teacher - Robustness Mean: 0.2111 ± 0.0146
+Student AUC: 0.6501 ± 0.0470
+Student - Parity Mean: 0.2795 ± 0.1082
+Student - Equality Mean: 0.2819 ± 0.0892
+Student - Counterfactual Fairness: 0.0702 ± 0.0145
+Student - Robustness Mean: 0.2595 ± 0.0315
+
